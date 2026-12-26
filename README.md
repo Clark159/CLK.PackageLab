@@ -91,9 +91,9 @@
 `package-license.txt` 欄位順序：類型、授權（簡寫）、套件。類型是 `adding`（需要新套件審查）、`updating`（需要升級套件版本）或 `-`（兩者皆非）。
 
 ```
--        GPL-2.0-FOSS | com.mysql:mysql-connector-j:jar:8.0.33
--        unknown      | commons-codec:commons-codec:jar:1.2
--        unknown      | oro:oro:jar:2.0.8
+-        GPL-2.0-FOSS           | com.mysql:mysql-connector-j:jar:8.0.33
+updating MetaStuff, Ltd License | dom4j:dom4j:jar:1.6.1-atlassian-4
+-        unknown                | oro:oro:jar:2.0.8
 ```
 
 ### 測試
@@ -107,7 +107,7 @@
 
 | 類型  | 測試案例 |
 |-------|---------|
-| Maven | `mysql-connector-j`（授權不在清單）、`atlassian-util-concurrent`（adding）、`commons-httpclient:3.1-atlassian-2`（updating） |
+| Maven | `mysql-connector-j`（授權不在清單）、`atlassian-util-concurrent`（adding）、`commons-httpclient:3.1-atlassian-2`（updating）、`dom4j:1.6.1-atlassian-4`（updating + 授權不在清單） |
 | NPM   | `@ckeditor/ckeditor5-utils`（GPL）、`@fortawesome/fontawesome-free`（AND 組合中含不在清單的 OFL） |
 | NuGet | `iTextSharp`（AGPL）、`Newtonsoft.Json 6.0.8`（licenseUrl 無法判定） |
 | PyPI  | `html2text`（GPL） |

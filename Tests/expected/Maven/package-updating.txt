@@ -1,3 +1,4 @@
 ﻿com.atlassian.pom:atlassian-base-pom:pom:51
 com.atlassian.pom:atlassian-public-pom:pom:42
 commons-httpclient:commons-httpclient:jar:3.1-atlassian-2
+dom4j:dom4j:jar:1.6.1-atlassian-4

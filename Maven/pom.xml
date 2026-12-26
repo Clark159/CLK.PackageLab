@@ -28,6 +28,12 @@
             <artifactId>atlassian-util-concurrent</artifactId>
             <version>3.0.0</version>
         </dependency>
+        <!-- 測試案例：updating + 授權不在允許清單 (MetaStuff, Ltd License) -->
+        <dependency>
+            <groupId>dom4j</groupId>
+            <artifactId>dom4j</artifactId>
+            <version>1.6.1-atlassian-4</version>
+        </dependency>
         <!-- 測試案例：updating (mavenRepository 有此套件，但沒有 atlassian 的此版本) -->
         <dependency>
             <groupId>commons-httpclient</groupId>
