@@ -94,8 +94,11 @@ do {
     $nugetConfigContent.Add('</configuration>')
     Set-Content 'nuget.config' -Value $nugetConfigContent -Encoding UTF8
 
+#$NugetExe = "C:\Users\B2999\Desktop\package\nuget.exe"
+
     # 建立 package-all.txt
-    & nuget restore `
+    #& $NugetExe restore `
+	& "$PSScriptRoot\nuget.exe" restore `
         $csprojFile.FullName `
         "-ConfigFile" "nuget.config" `
         "-PackagesDirectory" "./nuget_caches" `
