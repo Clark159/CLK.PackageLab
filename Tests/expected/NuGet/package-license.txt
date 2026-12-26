@@ -1,0 +1,2 @@
+﻿-        AGPL-3.0 | iTextSharp 5.5.13.4
+-        unknown  | Newtonsoft.Json 6.0.8

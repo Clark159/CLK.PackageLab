@@ -6,6 +6,10 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.8" />
+        <!-- 測試案例：授權不在允許清單 (licenseUrl 為 AGPL) -->
+        <PackageReference Include="iTextSharp" Version="5.5.13.4" />
+        <!-- 測試案例：授權不在允許清單 (licenseUrl 不是 licenses.nuget.org，無法判定) -->
+        <PackageReference Include="Newtonsoft.Json" Version="6.0.8" />
     </ItemGroup>
 
 </Project>

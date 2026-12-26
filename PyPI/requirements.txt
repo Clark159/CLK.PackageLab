@@ -3,3 +3,4 @@ charset-normalizer==3.4.9
 idna==3.18
 requests==2.31.0
 urllib3==2.7.0
+html2text==2024.2.26

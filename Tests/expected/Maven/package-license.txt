@@ -1,0 +1,6 @@
+﻿-        GPL-2.0-FOSS | com.mysql:mysql-connector-j:jar:8.0.33
+-        unknown      | commons-beanutils:commons-beanutils:jar:1.7.0
+-        unknown      | commons-codec:commons-codec:jar:1.2
+-        unknown      | dom4j:dom4j:jar:1.1
+-        unknown      | org.codehaus.plexus:plexus-i18n:jar:1.0-beta-10
+-        unknown      | oro:oro:jar:2.0.8
